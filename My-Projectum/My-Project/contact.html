@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us</title>
+    <link rel="stylesheet" href="stylec.css"> 
+</head>
+<body style="background-color: #1d86d0;">
+    <div class="header" style="margin-bottom: 20px;">
+        <div style="width: 100px"></div>
+        <div class="tabs">
+            <a href="Index.html" class="tcolor"> Contact us </a>
+            <a href="Galary.html" target="_blank" class="tcolor"> gallery </a>
+            <a href="contact.html" target="_blank" class="tcolor"> contact us </a>
+            <a href="policy.html" target="_blank" class="tcolor"> policy </a>
+        </div>
+        <div style="width: 100px; text-align: right">
+            <a href="login.html" target="_blank" style="padding-right: 24px;" class="btn-ghost"> login </a>
+        </div>
+    </div>
+    
+    <div class="contact-container padding-sides" style="margin-bottom: 20px;">
+        <h1>Contact Us</h1>
+        <form action="/submit_form" method="post"> 
+            <div class="form-group padding-sides">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" required>
+            </div>
+    
+            <div class="form-group padding-sides">
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+    
+            <div class="form-group padding-sides">
+                <label for="subject">Subject:</label>
+                <input type="text" id="subject" name="subject" required>
+            </div>
+    
+            <div class="form-group padding-sides">
+                <label for="message">Message:</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+    
+            <button type="submit">Send Message</button>
+        </form>
+    </div>
+    
+    <footer style="margin-top: 20px;">
+        2024 Al-Balqa Applied Uni | Privacy Policy
+    </footer>
+    
+</body>
+</html>

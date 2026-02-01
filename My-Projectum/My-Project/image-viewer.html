@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home</title>
+
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+
+    <img width="100%" height="auto" id="imageToChange" src="/assets/NewGate.jpg" alt="No">
+    
+
+    <script>
+        window.onload = function() {
+    // Get the current URL
+    let urlParams = new URLSearchParams(window.location.search);
+    
+    // Check if the 'img' parameter exists
+    if(urlParams.has('img')) {
+        // Get the value of the 'img' parameter
+        let imgParam = urlParams.get('img');
+        
+        // Call a function to change the image based on the parameter value
+        changeImage(imgParam);
+        console.log("done");
+
+    } else {
+        console.log("No 'img' parameter found in the URL.");
+    }
+}
+
+function changeImage(imgParam) {
+    // Reference the image element on the page (assuming it has an id 'imageToChange')
+    let imageElement = document.getElementById('imageToChange');
+    
+    // Use if statements or a switch case to change the image source
+    if(imgParam === '1') {
+        imageElement.src = 'assets/10324_1.jpg';
+    } else if(imgParam === '2') {
+        imageElement.src = 'assets/NewGate.jpg';
+    } else if(imgParam === '3') {
+        imageElement.src = 'assets/جامعة-البلقاء-removebg-preview.png';
+    } else if(imgParam === '4') {
+        imageElement.src = 'assets/10324_1.jpg';
+    } else if(imgParam === '5') {
+        imageElement.src = 'assets/NewGate.jpg';
+    } else if(imgParam === '6') {
+        imageElement.src = 'assets/10324_1.jpg';
+    } else if(imgParam === '7') {
+        imageElement.src = 'assets/NewGate.jpg';
+    } else if(imgParam === '8') {
+        imageElement.src = 'assets/جامعة-البلقاء-removebg-preview.png';
+    } else if(imgParam === '9') {
+        imageElement.src = 'assets/10324_1.jpg';
+        // Default image if the parameter doesn't match any options
+        imageElement.src = 'path/to/defaultImage.jpg';
+    }
+}
+
+
+    </script>
+  </body>

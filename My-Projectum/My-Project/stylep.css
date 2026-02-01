@@ -1,0 +1,108 @@
+
+        
+        html {
+            box-sizing: border-box;
+        }
+
+        *, *:before, *:after {
+            box-sizing: inherit;
+        }
+
+        body {
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: #d9eafc;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        a:-webkit-any-link {
+            color: none;
+            cursor: pointer;
+            text-decoration: none;
+        }
+
+        .header {
+            display: flex;
+            position: sticky;
+            top: 0;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            border-bottom: solid 2px #d6d6d6;
+            padding: 16px 8px;
+            z-index: 99;
+            background-color: #238ad3;
+        }
+
+        .tabs {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 16px;
+            width: 100%;
+        }
+
+        .content {
+            flex: 1;
+            padding: 40px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            color: #1d86d0;
+        }
+
+        .content h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .content p {
+            font-size: 18px;
+            line-height: 1.5;
+        }
+
+        .btn-ghost {
+            padding: 12px 24px;
+            background-color: transparent;
+            color: #1d86d0;
+            border: none;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: color 0.3s ease;
+            margin-top: 20px;
+        }
+
+        .btn-ghost:hover {
+            color: #238ad3;
+        }
+
+        .btn-ghost:focus {
+            outline: none;
+            text-decoration: underline;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background-color: #1d86d0;
+            color: white;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 10px;
+    
+        }
+
+        .logo {
+            max-width: 150px; /* Adjust this size based on your logo's dimensions */
+            height: auto;
+}
+
+    
